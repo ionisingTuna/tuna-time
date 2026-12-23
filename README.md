@@ -1,5 +1,7 @@
 # Tuna Time (TimeFlow)
 
+[Watch the 8 second promo](promo/promo.mp4)
+
 A personal time-tracking web app. Start a timer for a task, tag it, and see where your time goes. Entries are stored in your browser (localStorage), so there is no account and no server.
 
 ## Screenshots
