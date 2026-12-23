@@ -29,3 +29,25 @@ npm run dev
 ```sh
 npm run build
 ```
+
+
+## Code architecture
+
+```mermaid
+flowchart TD
+    Router["React Router: landing and /app"] --> Page["Index: tracking screen"]
+    Page --> Timer["TimeTracker: start and stop"]
+    Timer --> Local["Entries in browser localStorage"]
+    Local --> Log["TimeLog: recorded entries"]
+    Local --> Summary["TimeSummary: totals"]
+```
+
+## Local setup
+
+```mermaid
+flowchart TD
+    Repo["Clone with Node.js and npm installed"] --> Install["npm install"]
+    Install --> Dev["npm run dev"]
+    Dev --> Open["Open the app and add a test time entry"]
+    Install --> Build["Optional: npm run build"]
+```
