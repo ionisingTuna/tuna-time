@@ -2,6 +2,12 @@
 
 A personal time-tracking web app. Start a timer for a task, tag it, and see where your time goes. Entries are stored in your browser (localStorage), so there is no account and no server.
 
+## Screenshots
+
+![Tuna Time showing the timer, a time summary and top tasks from fictional entries](./time-tracker.png)
+
+Example time entries, stored only in the browser.
+
 ## Features
 
 - Timer with start, pause and stop, named per task
