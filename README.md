@@ -23,7 +23,6 @@ Example time entries, stored only in the browser.
 
 - Vite, React, TypeScript
 - shadcn-ui and Tailwind CSS
-- Built with [Lovable](https://lovable.dev/projects/5b07d480-ecdf-455f-9f40-3a47d643ddac)
 
 ## Run locally
 
