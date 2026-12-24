@@ -32,6 +32,10 @@ npm i
 npm run dev
 ```
 
+## Tests
+
+Run `npm test` for the timer and browser storage tests. GitHub Actions runs the tests and builds the app on pull requests and pushes to `main`.
+
 ## Build
 
 ```sh
