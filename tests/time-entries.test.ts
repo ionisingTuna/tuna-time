@@ -15,6 +15,22 @@ beforeEach(() => localStorage.clear());
 afterEach(cleanup);
 
 describe('useTimeEntries', () => {
+  it.each(['{broken', JSON.stringify([{ ...sample, id: 'entry-1', startTime: 'invalid' }])])(
+    'preserves a malformed log on mount and after a new entry', (raw) => {
+      localStorage.setItem('timeEntries', raw);
+      const { result } = renderHook(useTimeEntries);
+      expect(result.current.storageMessage).toMatch(/left untouched/);
+      expect(localStorage.getItem('timeEntries')).toBe(raw);
+      act(() => result.current.addEntry(sample));
+      expect(result.current.entries).toHaveLength(1);
+      expect(localStorage.getItem('timeEntries')).toBe(raw);
+    }
+  );
+
+  it('does not create an empty storage record merely by opening the app', () => {
+    renderHook(useTimeEntries);
+    expect(localStorage.getItem('timeEntries')).toBeNull();
+  });
   it('restores saved entries and revives the dates after remounting', () => {
     const first = renderHook(useTimeEntries);
     act(() => first.result.current.addEntry(sample));
